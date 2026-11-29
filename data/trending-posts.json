@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T15:17:54.229882+09:00",
+  "updatedAt": "2026-11-29T14:37:19.131797+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -923,10 +923,89 @@
       },
       "readmeUrl": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-11-29-obra--superpowers",
+      "title": "obra/superpowers: An agentic skills framework and software development methodology",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 11월 29일 14:37:19",
+      "createdAt": 1795930639131,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nSuperpowers is a comprehensive software development methodology designed for coding agents, built around composable skills and initial instructions to guide the agent’s behavior. It emphasizes a structured workflow starting from eliciting project requirements, drafting design, creating an implementation plan, and then executing development using test-driven development principles. The methodology leverages subagent-driven development, where multiple agents autonomously handle detailed tasks with review and verification steps. It supports many AI coding platforms through plugin installations and enforces systematic, evidence-based software creation.\n\n## 주요 기능\n\n- Structured end-to-end software development methodology for coding agents\n- Compositional skill library including brainstorming, planning, test-driven development, and code review\n- Subagent-driven development enabling autonomous, task-parallel agent workflows\n- Multi-platform support via plugins for numerous coding agent environments\n\n## 이런 경우에 활용할 수 있어요\n\n- Automating software development workflows with AI coding agents\n- Enforcing test-driven development and systematic debugging in AI-assisted coding\n- Parallelizing coding tasks using subagents for faster iteration\n- Improving clarity and correctness of software projects through continual plan review\n\n## 시작하기\n\nInstallation depends on the AI coding environment; the repository provides detailed plugin installation instructions for many platforms such as Claude Code, Codex, Cursor, Muse, and others. Typically, users install the Superpowers plugin via the platform’s marketplace or plugin manager.\n\n## 도입 전에 확인할 점\n\n- The methodology requires explicit approval at design and plan stages—agents don't proceed without confirmation.\n- Sessions can misbehave; users can invoke a diagnostic skill to analyze issues with detailed evidence.\n- Not all contributions are accepted; new skills must be compatible across supported platforms and follow strict guidelines.\n- Long sessions on some platforms may lose bootstrap hooks after session compaction, requiring fresh sessions.\n\n## 선정 기준과 저장소 정보\n\n- 2026-11-29 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 329,272 / 오늘 증가: 819\n- 주요 언어: Shell / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-11-29 14:37 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/obra/superpowers)\n- [원문 README](https://github.com/obra/superpowers/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-11-29",
+      "repository": {
+        "name": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "stars": 329272,
+        "todayStars": 819,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "license": "MIT",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "updatedAt": "2026-11-28T05:13:56Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/obra/superpowers/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-11-29-firecrawl--firecrawl",
+      "title": "firecrawl/firecrawl",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 11월 29일 14:37:19",
+      "createdAt": 1795930639131,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nFirecrawl is a knowledge infrastructure designed to enhance AI agents by enabling them to search, scrape, and access over 550 data providers through a single API. It supports both local and cloud deployments, allowing for web scraping, crawling, mapping, and interaction with web content, including JS-heavy pages and documents like PDFs. Firecrawl features an autonomous AI agent that can gather data without requiring specific URLs and offers integration with popular AI tools. The project is written in TypeScript, provides SDKs for multiple languages, and is open-source under the AGPL-3.0 license.\n\n## 주요 기능\n\n- Unified API to access 550+ data providers\n- Local and cloud deployment options for scraping and crawling\n- LLM-ready outputs including markdown and structured JSON\n- AI-driven interaction and autonomous agent capabilities\n\n## 이런 경우에 활용할 수 있어요\n\n- Enhancing AI agents with web data retrieval and real-time scraping\n- Automating data extraction from complex web pages and documents\n- Searching and mapping websites to discover and collect relevant information\n- Integrating with AI platforms like Claude Code, Cursor, and others\n\n## 시작하기\n\nFor Firecrawl Local, install using Rust's cargo (`cargo install firecrawl-local`), then run commands like `firecrawl-local scrape URL --markdown` to scrape pages. The Firecrawl API can be served locally via `firecrawl-local serve`. Alternatively, use Firecrawl Cloud without setup by calling its API with an API key or via CLI tools.\n\n## 도입 전에 확인할 점\n\n- Firecrawl respects robots.txt by default and users must comply with websites' terms and privacy policies when scraping.\n- The self-hosted full server requires setup of dependencies like Redis and PostgreSQL, and does not include Alexandria data provider integration.\n- Using Firecrawl interactions and autonomous agents requires managing API keys and usage credits on Firecrawl Cloud.\n- Firecrawl Local needs Rust and a C compiler for installation, which might require additional environment setup.\n\n## 선정 기준과 저장소 정보\n\n- 2026-11-29 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 212,437 / 오늘 증가: 717\n- 주요 언어: TypeScript / 라이선스 표기: AGPL-3.0\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-11-29 14:37 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/firecrawl/firecrawl)\n- [원문 README](https://github.com/firecrawl/firecrawl/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-11-29",
+      "repository": {
+        "name": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "stars": 212437,
+        "todayStars": 717,
+        "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+        "language": "TypeScript",
+        "license": "AGPL-3.0",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-crawler",
+          "ai-scraping",
+          "ai-search",
+          "crawler",
+          "data-extraction",
+          "html-to-markdown",
+          "llm",
+          "markdown",
+          "scraper",
+          "scraping",
+          "web-crawler",
+          "web-data",
+          "web-data-extraction",
+          "web-scraper",
+          "web-scraping",
+          "web-search",
+          "webscraping"
+        ],
+        "updatedAt": "2026-11-28T13:04:53Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-11-28",
+    "day": "2026-11-29",
     "sortBy": "total",
     "count": 2,
     "repositories": [
