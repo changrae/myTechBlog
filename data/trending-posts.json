@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T23:16:01.409945+09:00",
+  "updatedAt": "2026-12-03T05:04:44.244592+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -1160,10 +1160,89 @@
       },
       "readmeUrl": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-03-obra--superpowers",
+      "title": "obra/superpowers",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 03일 05:04:44",
+      "createdAt": 1796241884244,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nSuperpowers는 에이전트 기반 소프트웨어 개발을 위한 완전한 방법론을 제공하는 프레임워크입니다. 코딩 에이전트가 단순히 코딩에 뛰어드는 대신 먼저 요구사항과 설계를 도출하고 승인받은 후 구현 계획에 따라 테스트 주도 개발을 진행합니다. 각 작업은 독립적이고 검증 가능한 단위로 쪼개어 여러 하위 에이전트가 자율적으로 작업하며 품질 검토를 거칩니다. 이를 통해 개발 과정의 체계성과 효율성을 높인다고 주장합니다.\n\n## 주요 기능\n\n- 에이전트가 대화로부터 요구사항을 도출하고 설계 문서를 작성함\n- 작업 단위를 2~5분 분량으로 나누어 상세 계획과 테스트 케이스를 작성함\n- 하위 에이전트 주도로 각 작업을 구현하고 자동 검사 및 리뷰를 진행함\n- RED-GREEN-REFACTOR 테스트 주도 개발과 코드 리뷰를 엄격히 적용함\n\n## 이런 경우에 활용할 수 있어요\n\n- 코딩 에이전트와 함께 체계적이고 반복 가능한 소프트웨어 개발을 수행할 때\n- 에이전트 기반 자동화된 코드 작성 및 검증 프로세스를 도입하고자 할 때\n- 복잡한 프로젝트를 작은 작업 단위로 나누어 병렬 처리 및 품질 관리를 하고자 할 때\n- 테스트 주도 개발 및 지속적 코드 리뷰를 자연스럽게 적용할 워크플로우를 필요로 할 때\n\n## 시작하기\n\n각 코딩 에이전트 또는 플랫폼(harness)별로 설치 방법이 다릅니다. 주요 지원 에이전트(Claude Code, Codex, Cursor, Pi 등)별 공식 마켓플레이스 또는 명령어를 통해 플러그인 방식으로 설치하며, 설치 후 세션을 재시작해야 정상 동작합니다.\n\n## 도입 전에 확인할 점\n\n- 실행 및 성능 검증에 대한 공식 문서는 제공되지 않음\n- 하위 에이전트 기능 및 플러그인 호환성은 에이전트별로 상이할 수 있음\n- 비정상 동작 시 별도 진단 기능을 통해 문제를 분석해야 함\n- 새 스킬 추가 및 수정에 대한 깐깐한 기여 가이드라인이 존재함\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-03 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 331,315 / 오늘 증가: 975\n- 주요 언어: Shell / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-03 05:04 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/obra/superpowers)\n- [원문 README](https://github.com/obra/superpowers/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-03",
+      "repository": {
+        "name": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "stars": 331315,
+        "todayStars": 975,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "license": "MIT",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "updatedAt": "2026-11-28T05:13:56Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/obra/superpowers/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-03-firecrawl--firecrawl",
+      "title": "firecrawl/firecrawl - Knowledge Infrastructure for Smarter AI Agents",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 03일 05:04:44",
+      "createdAt": 1796241884244,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nFirecrawl is a knowledge infrastructure designed to connect AI agents directly to the web and to Alexandria, a library of specialized data sources. It enables agents to search, scrape, interact with web pages, and autonomously gather information using a single API key. The project supports local self-hosted usage as well as scalable cloud operations, with accessible SDKs in multiple programming languages. Firecrawl combines web data extraction with structured data retrieval from authoritative sources, aiming to improve the intelligence and capabilities of AI agents.\n\n## 주요 기능\n\n- Supports searching, scraping, and interacting with web pages dynamically including JavaScript-heavy content.\n- Provides an autonomous AI agent that can perform multi-step web navigation and data gathering without URLs.\n- Includes SDKs for Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP, and Elixir to facilitate integration.\n- Offers both local self-hosted operation and scalable cloud service usage with seamless fallback between them.\n\n## 이런 경우에 활용할 수 있어요\n\n- Enhancing AI agents with real-time access to web content and authoritative datasets.\n- Automating data extraction, web crawling, and mapping of websites for structured knowledge.\n- Integrating web-interaction capabilities into autonomous agents for complex tasks.\n- Providing a unified API for AI-powered search and data retrieval across the full web and specialized databases.\n\n## 시작하기\n\nYou can start using Firecrawl immediately without signup by running the CLI scrape command, for example: `npx -y firecrawl-cli@latest scrape For local installation, install Firecrawl Local via Rust's cargo tool and run commands locally. Detailed SDK usage examples in Python and Node.js are provided in the documentation.\n\n## 도입 전에 확인할 점\n\n- Users are responsible for complying with target websites' scraping policies and terms of use.\n- Firecrawl respects robots.txt directives by default to honor website restrictions.\n- Alexandria data provider access requires Firecrawl Cloud or login with API key; it is not included in self-hosted server.\n- The software is licensed primarily under AGPL-3.0, which has specific distribution and usage requirements.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-03 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 215,239 / 오늘 증가: 842\n- 주요 언어: TypeScript / 라이선스 표기: AGPL-3.0\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-03 05:04 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/firecrawl/firecrawl)\n- [원문 README](https://github.com/firecrawl/firecrawl/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-03",
+      "repository": {
+        "name": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "stars": 215239,
+        "todayStars": 842,
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "license": "AGPL-3.0",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-crawler",
+          "ai-scraping",
+          "ai-search",
+          "crawler",
+          "data-extraction",
+          "html-to-markdown",
+          "llm",
+          "markdown",
+          "scraper",
+          "scraping",
+          "web-crawler",
+          "web-data",
+          "web-data-extraction",
+          "web-scraper",
+          "web-scraping",
+          "web-search",
+          "webscraping"
+        ],
+        "updatedAt": "2026-12-02T15:41:06Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-01",
+    "day": "2026-12-03",
     "sortBy": "total",
     "count": 2,
     "repositories": [
