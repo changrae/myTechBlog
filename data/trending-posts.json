@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T08:45:46.983874+09:00",
+  "updatedAt": "2026-12-05T14:59:22.591477+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -1318,15 +1318,71 @@
       },
       "readmeUrl": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-05-mattpocock--skills",
+      "title": "mattpocock/skills: Skills for Real Engineers — Agent Skill Set for Software Development",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 05일 14:59:22",
+      "createdAt": 1796450362591,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nThis repository provides a curated set of agent skills designed to aid engineers in real-world software development tasks. Created from the author's extensive engineering experience, these skills address common issues in agent-driven coding such as misaligned requirements, verbosity, unreliable code, and architectural degradation. The skills emphasize control, adaptability, composability, and integration with various AI coding agents. The repository includes tools for requirements elicitation, test-driven development, bug diagnosis, codebase improvement, and productivity workflows.\n\n## 주요 기능\n\n- Comprehensive agent skills for engineering tasks like triage, grilling, TDD, and code review\n- Supports multiple AI agents including Claude, Codex, GitHub Copilot, and Gemini with dedicated installation instructions\n- Focus on bridging communication gaps with 'grilling' sessions and maintaining shared domain languages\n- Includes automated feedback loops and architecture improvement utilities to reduce bugs and prevent codebase entropy\n\n## 이런 경우에 활용할 수 있어요\n\n- Conduct detailed requirement elicitation to align AI agents and developers\n- Implement test-driven development cycles through agent-driven red-green-refactor loops\n- Manage and triage issues in various trackers with labeling automation\n- Improve codebase design by spotting architectural opportunities and refactoring candidates\n\n## 시작하기\n\nInstall the skills plugin corresponding to your AI agent (Claude, Codex, Copilot, Gemini, or others) using provided commands. Then run the '/setup-matt-pocock-skills' command once per project to configure issue tracker, triage labels, and documentation storage locations.\n\n## 도입 전에 확인할 점\n\n- Installing skills for multiple agents simultaneously can result in duplicate skills being loaded\n- The architectural improvement skill acts as a survey tool; it does not automatically refactor legacy code\n- Requires manual updates for some agents and manual interaction to maintain skills\n- Users should understand the underlying engineering principles; the skills facilitate, not replace, software development expertise\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-05 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 339,741 / 오늘 증가: 694\n- 주요 언어: Shell / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-05 14:59 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/mattpocock/skills)\n- [원문 README](https://github.com/mattpocock/skills/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-05",
+      "repository": {
+        "name": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "stars": 339741,
+        "todayStars": 694,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "license": "MIT",
+        "topics": [],
+        "updatedAt": "2026-12-04T20:12:35Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-05-TauricResearch--TradingAgents",
+      "title": "TauricResearch/TradingAgents: Towards Agentic Finance Research",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 05일 14:59:22",
+      "createdAt": 1796450362591,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nTradingAgents is a TypeScript-based framework designed for agentic finance research using multi-agent large language models (LLMs). It integrates multiple specialized agents that analyze equities, macro strategy, quantitative research, and risk to answer financial questions with sourced data. The system supports various AI model providers including Tauric AI, OpenAI, Anthropic, and self-hosted models. Users interact through a terminal interface enabling dynamic question answering, research planning, and exportable reports. The project emphasizes transparency by marking all answer figures with their source references.\n\n## 주요 기능\n\n- Multi-agent LLM framework tailored for financial research\n- Supports multiple AI providers and self-hosted models\n- Includes specialized agents for equity, macro, quant, and risk analysis\n- Interactive terminal interface with commands for research and exporting\n\n## 이런 경우에 활용할 수 있어요\n\n- Financial data analysis and modeling\n- Equity and market valuation research\n- Risk assessment and portfolio review\n- Macro and sector strategy investigation\n\n## 시작하기\n\nTo begin, obtain a Tauric API key by signing up at tauric.ai, then install TradingAgents via the provided script or npm package. Run the application with the 'tradingagents' command in your terminal to start interacting with the agents.\n\n## 도입 전에 확인할 점\n\n- The tool conducts research and analysis but does not execute trades.\n- API keys are required for different model providers, which may have usage constraints.\n- Users should verify sources of figures as answers include linked references.\n- Customization requires adding agents or skills as Markdown files, which needs familiarity with the framework.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-05 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 125,263 / 오늘 증가: 215\n- 주요 언어: TypeScript / 라이선스 표기: Apache-2.0\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-05 14:59 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/TauricResearch/TradingAgents)\n- [원문 README](https://github.com/TauricResearch/TradingAgents/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-05",
+      "repository": {
+        "name": "TauricResearch/TradingAgents",
+        "url": "https://github.com/TauricResearch/TradingAgents",
+        "stars": 125263,
+        "todayStars": 215,
+        "description": "TradingAgents: Towards Agentic Finance Research",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "topics": [
+          "agent",
+          "finance",
+          "llm",
+          "multiagent",
+          "trading"
+        ],
+        "updatedAt": "2026-12-04T19:03:17Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/TauricResearch/TradingAgents/blob/main/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-04",
+    "day": "2026-12-05",
     "sortBy": "total",
     "count": 2,
     "repositories": [
-      "obra/superpowers",
-      "firecrawl/firecrawl"
+      "mattpocock/skills",
+      "TauricResearch/TradingAgents"
     ]
   }
 }
