@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T14:59:22.591477+09:00",
+  "updatedAt": "2026-12-06T14:48:34.260262+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -1374,15 +1374,67 @@
       },
       "readmeUrl": "https://github.com/TauricResearch/TradingAgents/blob/main/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-06-mattpocock--skills",
+      "title": "mattpocock/skills: Skills for Real Engineers",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 06일 14:48:34",
+      "createdAt": 1796536114260,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nThis repository offers a curated set of engineering and productivity \"skills\" designed to enhance AI-assisted software development. The skills aim to bridge communication gaps between developers and agents, improve code quality through test-driven development and debugging disciplines, and encourage better software architecture. They are small, adaptable, and composable modules developed from extensive engineering experience. The repository integrates with multiple agents and provides tools to maintain alignment and improve engineering workflows.\n\n## 주요 기능\n\n- User-invoked and model-invoked skills to orchestrate and automate engineering tasks.\n- Supports grilling sessions for detailed requirement gathering and shared domain modeling.\n- Includes TDD and debugging workflows to improve code correctness.\n- Tools to assess and improve codebase architecture regularly.\n\n## 이런 경우에 활용할 수 있어요\n\n- Aligning AI agents with developer intentions through structured questioning.\n- Implementing test-driven development with continuous feedback loops.\n- Managing issue triage and automating ticket generation from specs.\n- Improving codebase maintainability with architecture surveys and modular design practices.\n\n## 시작하기\n\nInstall via plugins or script commands specific to various agents like Claude Code, Codex, GitHub Copilot, Gemini CLI, or manually with npm scripts. After installation, run the `/setup-matt-pocock-skills` command in your agent to configure issue trackers, ticket labels, and documentation paths. Then you can start invoking various skills as needed.\n\n## 도입 전에 확인할 점\n\n- Installing skills for multiple agents simultaneously installs duplicates; choose one per agent.\n- These skills require manual updates or appropriate agent/plugin configurations to stay current.\n- Some features depend on integration with issue trackers and local project configurations, requiring initial setup.\n- The skills facilitate process discipline but do not guarantee code correctness or bug-free outcomes.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-06 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 340,650 / 오늘 증가: 1,125\n- 주요 언어: Shell / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-06 14:48 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/mattpocock/skills)\n- [원문 README](https://github.com/mattpocock/skills/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-06",
+      "repository": {
+        "name": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "stars": 340650,
+        "todayStars": 1125,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "license": "MIT",
+        "topics": [],
+        "updatedAt": "2026-12-05T12:05:08Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-06-ggml-org--llama.cpp",
+      "title": "llama.cpp - LLM inference in C/C++",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 06일 14:48:34",
+      "createdAt": 1796536114260,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nllama.cpp is a C/C++ project designed to enable large language model (LLM) inference with minimal setup and competitive performance across diverse hardware platforms. It builds upon the ggml library to support local and cloud-based inference workflows. The repository provides multiple installation methods, including scripted installs, Docker images, and source builds, alongside tools like CLI and server components for model interaction. The project documents extensive usage guides and development tips, catering to both end users and contributors.\n\n## 주요 기능\n\n- Lightweight LLM inference engine implemented in C/C++.\n- Supports running and serving language models locally and on the cloud.\n- Includes tools such as a command-line interface and an OpenAI-compatible API server.\n- Provides detailed documentation for building, running on Docker, Android support, and multi-GPU usage.\n\n## 이런 경우에 활용할 수 있어요\n\n- Running LLM inference on different hardware with minimal setup.\n- Serving language models via an OpenAI-compatible API server.\n- Integrating text-to-speech features and multimodal capabilities.\n- Building custom workflows with supplied CLI tools and grammars.\n\n## 시작하기\n\nInstallation options include running an install script via curl or PowerShell, using Docker images, downloading pre-built binaries from the releases page, or building from source using the repository. After installation, users can download and run models directly from Hugging Face or launch the API server as documented.\n\n## 도입 전에 확인할 점\n\n- Performance and compatibility depend on target hardware and proper configuration.\n- Model downloads and usage require network access and sufficient local resources.\n- Advanced features such as multi-GPU support may require additional setup and troubleshooting.\n- Users should review documentation for up-to-date notes on building and running the software.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-06 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 137,717 / 오늘 증가: 173\n- 주요 언어: C++ / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-06 14:48 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/ggml-org/llama.cpp)\n- [원문 README](https://github.com/ggml-org/llama.cpp/blob/master/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-06",
+      "repository": {
+        "name": "ggml-org/llama.cpp",
+        "url": "https://github.com/ggml-org/llama.cpp",
+        "stars": 137717,
+        "todayStars": 173,
+        "description": "LLM inference in C/C++",
+        "language": "C++",
+        "license": "MIT",
+        "topics": [
+          "ggml"
+        ],
+        "updatedAt": "2026-12-06T03:23:07Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/ggml-org/llama.cpp/blob/master/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-05",
+    "day": "2026-12-06",
     "sortBy": "total",
     "count": 2,
     "repositories": [
       "mattpocock/skills",
-      "TauricResearch/TradingAgents"
+      "ggml-org/llama.cpp"
     ]
   }
 }
