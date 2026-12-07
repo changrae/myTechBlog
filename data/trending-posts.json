@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T14:48:34.260262+09:00",
+  "updatedAt": "2026-12-07T15:12:29.844185+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -1426,15 +1426,92 @@
       },
       "readmeUrl": "https://github.com/ggml-org/llama.cpp/blob/master/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-07-bitcoin--bitcoin",
+      "title": "bitcoin/bitcoin - Bitcoin Core integration/staging tree",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 07일 15:12:29",
+      "createdAt": 1796623949844,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nBitcoin Core is the reference implementation of the Bitcoin protocol. It connects to the Bitcoin peer-to-peer network to download and fully validate blockchain data including blocks and transactions. The software includes both a wallet and an optional graphical user interface. This repository hosts the main development branch, which is regularly built and tested but may not always be stable. Official stable releases are tagged from dedicated release branches.\n\n## 주요 기능\n\n- Full validation of Bitcoin blocks and transactions\n- Includes a Bitcoin wallet and an optional graphical user interface\n- Supports peer-to-peer network connectivity\n- Comprehensive testing with automated unit and integration tests\n\n## 이런 경우에 활용할 수 있어요\n\n- Running a full Bitcoin node for secure and independent transaction validation\n- Developing and testing improvements or features for Bitcoin Core\n- Educational use for understanding Bitcoin protocol implementation\n- Wallet management and cryptocurrency transactions\n\n## 시작하기\n\nTo get started, users can download pre-built binary versions from the official Bitcoin Core website linked in the README. Developers can build and test the source code following build instructions and run automated unit tests with 'ctest'.\n\n## 도입 전에 확인할 점\n\n- The master branch may not be fully stable; stable releases are provided via tagged release branches.\n- Development requires thorough code review and testing due to the security-critical nature of the project.\n- Translation changes are managed externally through a dedicated translation platform, not via GitHub pull requests.\n- Manual QA testing by individuals other than the developer is recommended, especially for major changes.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-07 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 91,828 / 오늘 증가: 276\n- 주요 언어: C++ / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-07 15:12 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/bitcoin/bitcoin)\n- [원문 README](https://github.com/bitcoin/bitcoin/blob/master/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-07",
+      "repository": {
+        "name": "bitcoin/bitcoin",
+        "url": "https://github.com/bitcoin/bitcoin",
+        "stars": 91828,
+        "todayStars": 276,
+        "description": "Bitcoin Core integration/staging tree",
+        "language": "C++",
+        "license": "MIT",
+        "topics": [
+          "bitcoin",
+          "c-plus-plus",
+          "cryptocurrency",
+          "cryptography",
+          "p2p"
+        ],
+        "updatedAt": "2026-12-06T12:50:40Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/bitcoin/bitcoin/blob/master/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-07-unslothai--unsloth",
+      "title": "unslothai/unsloth: Local UI for running and training LLMs and diffusion models",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 07일 15:12:29",
+      "createdAt": 1796623949844,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nUnsloth is a desktop application designed to run and train large language models (LLMs) and diffusion models locally across multiple platforms, including Windows, macOS, and Linux. It supports various models such as Qwen4, DeepSeek-V4.1, Gemma 4, and others, enabling features like multi-GPU support and Vulkan backend usage. The software provides capabilities for running agents, fine-tuning models, embedding, audio processing, and remote access through LAN or secure HTTPS. It offers a desktop app, web UI (Unsloth Studio), and code-based core for flexible deployment.\n\n## 주요 기능\n\n- Support for running and training diverse LLMs and diffusion models including Qwen4, MiniMax-H3, Gemma 4, and DeepSeek-V4.\n- Multi-platform support with compatibility for NVIDIA, AMD, Intel GPUs and CPUs using Vulkan backend.\n- Includes agents and tools for code execution, browsing, file editing, and sandboxing for secure command execution.\n- Supports fine-tuning methods like RL, LoRA, QLoRA, and allows model export in formats like GGUF and FP8.\n\n## 이런 경우에 활용할 수 있어요\n\n- Locally running and fine-tuning LLMs and diffusion models for research or application development.\n- Integrating AI agents with local models for automated coding, browsing, and file management.\n- Training embedding and audio models with reduced VRAM usage and increased speed.\n- Providing secure remote or LAN access to models via HTTPS and Cloudflare integration.\n\n## 시작하기\n\nUsers can get started by downloading the native Unsloth Desktop app for their OS from GitHub Releases or unsloth.ai. Alternatively, installation can be done via shell scripts, Homebrew, Winget, or Docker images. After installation, Unsloth Studio can be launched with 'unsloth studio' command for local or secure remote use.\n\n## 도입 전에 확인할 점\n\n- Exposing Unsloth over a network requires careful password management to maintain security.\n- Running with server-side tools enabled by default could pose security risks if not properly controlled.\n- Port configuration may require adjustments if default ports are occupied or restricted by browsers.\n- Some advanced features and GPU-specific setups may need additional configuration or specific environment variables.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-07 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 81,786 / 오늘 증가: 476\n- 주요 언어: Python / 라이선스 표기: Apache-2.0\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-07 15:12 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/unslothai/unsloth)\n- [원문 README](https://github.com/unslothai/unsloth/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-07",
+      "repository": {
+        "name": "unslothai/unsloth",
+        "url": "https://github.com/unslothai/unsloth",
+        "stars": 81786,
+        "todayStars": 476,
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "topics": [
+          "agent",
+          "ai",
+          "chatgpt",
+          "deepseek",
+          "fine-tuning",
+          "gemma",
+          "image-generation",
+          "llama",
+          "llm",
+          "llms",
+          "openai",
+          "python",
+          "qwen",
+          "reinforcement-learning",
+          "self-hosted",
+          "stable-diffusion",
+          "text-to-speech",
+          "tts",
+          "ui",
+          "unsloth"
+        ],
+        "updatedAt": "2026-12-07T06:12:03Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/unslothai/unsloth/blob/main/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-06",
+    "day": "2026-12-07",
     "sortBy": "total",
     "count": 2,
     "repositories": [
-      "mattpocock/skills",
-      "ggml-org/llama.cpp"
+      "bitcoin/bitcoin",
+      "unslothai/unsloth"
     ]
   }
 }
