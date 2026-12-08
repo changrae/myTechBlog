@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T15:12:29.844185+09:00",
+  "updatedAt": "2026-12-08T18:49:18.574225+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -1503,15 +1503,93 @@
       },
       "readmeUrl": "https://github.com/unslothai/unsloth/blob/main/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-08-avelino--awesome-go",
+      "title": "avelino/awesome-go",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 08일 18:49:18",
+      "createdAt": 1796723358574,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nThis repository is a curated list of Go programming language frameworks, libraries, and software tools. It serves as a comprehensive collection, covering a wide range of topics such as AI, authentication, audio processing, and more. The list is community-driven and actively maintained to provide up-to-date resources. It aims to aid Go developers in finding relevant packages and tools efficiently.\n\n## 주요 기능\n\n- Extensive categorization of Go packages and libraries\n- Includes popular and niche Go tools in areas like AI, audio, authentication\n- Community contributions ensure the list is continuously updated\n- Provides badges for build status, Slack, and other integrations\n\n## 이런 경우에 활용할 수 있어요\n\n- Discovering libraries and frameworks for Go projects\n- Finding tools to implement specific functionalities in Go\n- Exploring popular and emerging Go ecosystem packages\n- Learning about Go packages in various domains like AI, networking, databases\n\n## 시작하기\n\nThe README does not specify installation or setup instructions; it primarily serves as a resource list and guide for Go developers to explore available packages.\n\n## 도입 전에 확인할 점\n\n- The repository is a curated list, not a software project to run directly\n- Users should verify maintenance status of individual libraries listed\n- Some listed packages may have varying levels of maturity or documentation\n- No direct support or usage instructions for listed packages are provided within this repo\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-08 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 198,367 / 오늘 증가: 219\n- 주요 언어: Go / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-08 18:49 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/avelino/awesome-go)\n- [원문 README](https://github.com/avelino/awesome-go/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-08",
+      "repository": {
+        "name": "avelino/awesome-go",
+        "url": "https://github.com/avelino/awesome-go",
+        "stars": 198367,
+        "todayStars": 219,
+        "description": "A curated list of awesome Go frameworks, libraries and software",
+        "language": "Go",
+        "license": "MIT",
+        "topics": [
+          "awesome",
+          "awesome-list",
+          "go",
+          "golang",
+          "golang-library",
+          "hacktoberfest"
+        ],
+        "updatedAt": "2026-12-06T11:36:28Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/avelino/awesome-go/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-08-tt-a1i--archify",
+      "title": "tt-a1i/archify: Interactive Diagram and Architecture Visualization Tool",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 08일 18:49:18",
+      "createdAt": 1796723358574,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nArchify is an open-source JavaScript tool that transforms ideas, plans, or codebases into interactive diagrams or comprehensive one-page answers. It supports 10 types of diagrams, architecture diagnosis, story videos, and pull request walkthroughs, providing visual insights into system design and code analysis. The platform integrates with AI agents like Claude Code, Codex, Cursor, and others to generate and refine diagrams through chat interactions. Users can start from descriptions or repositories, and export interactive HTML files for easy sharing and exploration.\n\n## 주요 기능\n\n- Supports 10 diagram types and one-page answers in multiple styles\n- Built-in architecture diagnosis with code analysis for dependencies and complexity\n- Generates story videos and PR/MR walkthroughs for deeper understanding\n- Interactive standalone HTML output with theme switching and export options\n\n## 이런 경우에 활용할 수 있어요\n\n- Visualizing software architecture and system design from repositories or concepts\n- Creating explainer pages that combine diagrams, steps, charts, and references\n- Diagnosing and mapping codebase dependencies, cycles, and hotspots\n- Generating narrated story videos or integrating diagrams into pull request reviews\n\n## 시작하기\n\nInstall Archify via an AI agent by pasting the installation command into the agent or use npx commands for different agent integrations. Then describe your idea or repository to the agent in natural language prompts to generate diagrams and iteratively refine them through chat commands.\n\n## 도입 전에 확인할 점\n\n- Archify is open source but some third-party online services and paid plans are operated separately and are not part of Archify itself\n- It relies on external AI agents for installations and diagram generation, requiring compatible agent setup\n- Updates are user-managed; automatic updates are not performed by Archify\n- Interactive outputs may require network connection for external links, even though HTML files are self-contained\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-08 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 106,017 / 오늘 증가: 712\n- 주요 언어: JavaScript / 라이선스 표기: Apache-2.0\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-08 18:49 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/tt-a1i/archify)\n- [원문 README](https://github.com/tt-a1i/archify/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-08",
+      "repository": {
+        "name": "tt-a1i/archify",
+        "url": "https://github.com/tt-a1i/archify",
+        "stars": 106017,
+        "todayStars": 712,
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "language": "JavaScript",
+        "license": "Apache-2.0",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "architecture-diagram",
+          "claude-code",
+          "claude-skills",
+          "code-analysis",
+          "codex",
+          "coding-agents",
+          "deepseek-harness",
+          "developer-tools",
+          "diagrams",
+          "diagrams-as-code",
+          "dsh-plugin",
+          "flowchart",
+          "llm",
+          "mermaid",
+          "opencode",
+          "software-architecture",
+          "system-design",
+          "visualization"
+        ],
+        "updatedAt": "2026-12-08T09:14:30Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/tt-a1i/archify/blob/main/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "sortBy": "total",
     "count": 2,
     "repositories": [
-      "bitcoin/bitcoin",
-      "unslothai/unsloth"
+      "avelino/awesome-go",
+      "tt-a1i/archify"
     ]
   }
 }
