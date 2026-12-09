@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T18:49:18.574225+09:00",
+  "updatedAt": "2026-12-09T18:38:55.263807+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -1581,15 +1581,96 @@
       },
       "readmeUrl": "https://github.com/tt-a1i/archify/blob/main/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-09-nodejs--node",
+      "title": "nodejs/node",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 09일 18:38:55",
+      "createdAt": 1796809135263,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nNode.js is an open-source, cross-platform JavaScript runtime environment designed to execute JavaScript code outside a web browser. It supports various release types including Alpha, Current, LTS (Long Term Support), and nightly builds, each tailored for different development and production needs. The project follows an open governance model and encourages community collaboration to drive its development. Documentation, binaries, and building instructions are provided to support developers working with Node.js.\n\n## 주요 기능\n\n- Cross-platform JavaScript runtime environment.\n- Multiple release types: Alpha, Current, LTS, Nightly.\n- Open governance model with community-driven development.\n- Comprehensive documentation and verification tools for binaries.\n\n## 이런 경우에 활용할 수 있어요\n\n- Building server-side applications with JavaScript.\n- Developing real-time network applications.\n- Testing new JavaScript features in Alpha/Current releases.\n- Using stable LTS releases for production environments.\n\n## 시작하기\n\nTo build Node.js from source, follow the instructions in the provided BUILDING.md file. Binaries and installers can be downloaded from the official Node.js website or release pages.\n\n## 도입 전에 확인할 점\n\n- Alpha and Current releases may have unstable or changing APIs not suitable for production.\n- Nightly releases are automated and untested, recommended for experimental use only.\n- LTS releases prioritize stability and security; backports are limited to tested changes.\n- Community guidelines must be followed as per the project's Code of Conduct.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-09 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 123,794 / 오늘 증가: 45\n- 주요 언어: JavaScript / 라이선스 표기: NOASSERTION\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-09 18:38 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/nodejs/node)\n- [원문 README](https://github.com/nodejs/node/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-09",
+      "repository": {
+        "name": "nodejs/node",
+        "url": "https://github.com/nodejs/node",
+        "stars": 123794,
+        "todayStars": 45,
+        "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+        "language": "JavaScript",
+        "license": "NOASSERTION",
+        "topics": [
+          "javascript",
+          "js",
+          "linux",
+          "macos",
+          "mit",
+          "node",
+          "nodejs",
+          "runtime",
+          "windows"
+        ],
+        "updatedAt": "2026-12-09T09:17:40Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/nodejs/node/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-09-ruvnet--ruflo",
+      "title": "ruvnet/ruflo: Agent Meta-Harness for Intelligent Multi-Agent Systems",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 09일 18:38:55",
+      "createdAt": 1796809135263,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nRuflo is a TypeScript-based framework designed to deploy intelligent multi-agent swarms, orchestrate autonomous workflows, and build conversational AI systems. It features adaptive memory, self-learning intelligence, agent federation, and deep integration with models like Claude Code, Codex, and others. Users can coordinate numerous specialized agents for tasks such as code analysis, automated testing, security auditing, and document generation. The framework provides a comprehensive console within Claude Code for monitoring, controlling, and analyzing agent operations.\n\n## 주요 기능\n\n- Adaptive memory with vector search and persistent agent databases\n- Multi-agent swarms with hierarchical and mesh coordination\n- Self-learning intelligence with neural patterns and reasoning systems\n- Secure zero-trust federation for cross-machine and organizational collaboration\n\n## 이런 경우에 활용할 수 있어요\n\n- Automated code review, test generation, and risk analysis for software projects\n- Orchestration of autonomous agent workflows in development and business domains\n- Building conversational AI assistants with integrated plugin marketplace\n- Security auditing and vulnerability scanning with dedicated agents\n\n## 시작하기\n\nRun 'npx ruflo@latest init' in your project folder to add ruflo agents, hooks, memory, and MCP server. Then use Claude Code in the same folder to assign tasks to ruflo swarms. The setup supports various install paths including CLI, plugins within Claude Code, and use with other MCP clients.\n\n## 도입 전에 확인할 점\n\n- Running mods and plugins requires careful review since they operate with user account permissions.\n- Setup commands differ across environments; Windows users may need to prefer npx commands over POSIX shell scripts.\n- Network, spending, and potentially destructive operations require explicit user approval during agent missions.\n- The system assumes familiarity with Claude Code, MCP server concepts, and agent orchestration methodologies.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-09 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 83,589 / 오늘 증가: 129\n- 주요 언어: TypeScript / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-09 18:38 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/ruvnet/ruflo)\n- [원문 README](https://github.com/ruvnet/ruflo/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-09",
+      "repository": {
+        "name": "ruvnet/ruflo",
+        "url": "https://github.com/ruvnet/ruflo",
+        "stars": 83589,
+        "todayStars": 129,
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "language": "TypeScript",
+        "license": "MIT",
+        "topics": [
+          "agent-memory",
+          "agent-orchestration",
+          "agentic-ai",
+          "agentic-workflow",
+          "ai-agents",
+          "autonomous-agents",
+          "claude",
+          "claude-code",
+          "codex",
+          "hnsw",
+          "mcp",
+          "mcp-server",
+          "multi-agent",
+          "multi-agent-systems",
+          "plugins",
+          "rvf",
+          "swarm",
+          "swarm-intelligence",
+          "typescript",
+          "vector-search"
+        ],
+        "updatedAt": "2026-12-09T07:28:43Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/ruvnet/ruflo/blob/main/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-08",
+    "day": "2026-12-09",
     "sortBy": "total",
     "count": 2,
     "repositories": [
-      "avelino/awesome-go",
-      "tt-a1i/archify"
+      "nodejs/node",
+      "ruvnet/ruflo"
     ]
   }
 }
