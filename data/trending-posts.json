@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T18:38:55.263807+09:00",
+  "updatedAt": "2026-12-10T21:58:36.846802+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -1662,15 +1662,93 @@
       },
       "readmeUrl": "https://github.com/ruvnet/ruflo/blob/main/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-10-NousResearch--hermes-agent",
+      "title": "hermes-agent: The self-improving AI agent by Nous Research",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 10일 21:58:36",
+      "createdAt": 1796907516846,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nhermes-agent is a Python-based AI agent that autonomously improves its skills through experience and persistent learning. It supports multiple language models and can run on a variety of platforms including cloud VMs, serverless infrastructure, and local devices. The agent features a rich terminal UI, multi-platform messaging gateways, scheduled automation, and extensible subagents. It aims to offer a persistent, cross-session personalized AI assistant that integrates diverse tools and supports research workflows.\n\n## 주요 기능\n\n- Built-in learning loop with autonomous skill creation and self-improvement\n- Supports multiple LLM providers with easy switching and integrations\n- Multi-platform interface: CLI and messaging apps like Telegram, Discord, Slack, WhatsApp, Signal\n- Scheduled automation with natural language cron jobs and parallel subagents for complex workflows\n\n## 이런 경우에 활용할 수 있어요\n\n- Personalized AI assistant accessible from desktop or messaging platforms\n- Automated scheduled reporting, backups, and audits using natural language\n- Research applications involving batch trajectory generation and training data compression\n- Integration with multiple LLM providers and tools without code changes\n\n## 시작하기\n\nInstallation is available via one-line scripts for Linux/macOS/WSL2 and native Windows PowerShell. After installation, users start interaction with 'hermes' command and configure models, tools, and gateways via CLI commands like 'hermes model' and 'hermes gateway'. A full setup wizard is also provided.\n\n## 도입 전에 확인할 점\n\n- Antivirus software might falsely flag bundled components (uv.exe) as malware; verification and whitelisting instructions are provided.\n- Forks must use their own Google Cloud OAuth client as reuse of Nous Research's client is disallowed.\n- Running on some platforms might require additional configuration, e.g., Termux on Android uses a special guide.\n- Users should review documentation carefully for setup, commands, and security features due to the project complexity.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-10 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 269,907 / 오늘 증가: 376\n- 주요 언어: Python / 라이선스 표기: NOASSERTION\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-10 21:58 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/NousResearch/hermes-agent)\n- [원문 README](https://github.com/NousResearch/hermes-agent/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-10",
+      "repository": {
+        "name": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "stars": 269907,
+        "todayStars": 376,
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "license": "NOASSERTION",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "updatedAt": "2026-12-10T12:58:25Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-10-koala73--worldmonitor",
+      "title": "koala73/worldmonitor: Open-source real-time global intelligence dashboard",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 10일 21:58:36",
+      "createdAt": 1796907516846,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nWorld Monitor is an open-source platform offering a real-time global intelligence dashboard powered by AI for news aggregation, geopolitical monitoring, and infrastructure tracking. It provides multiple access surfaces including a web app, desktop app, terminal dashboard, CLI, and SDKs across various languages, aiming for unified situational awareness. The platform integrates diverse data streams such as military, economic, disaster, and market data, alongside a country instability index. It supports multilingual UI, native desktop clients, and programmatic access through REST API and MCP server endpoints.\n\n## 주요 기능\n\n- AI-synthesized curated news feeds with geopolitical and market data integration\n- Dual map engine with 3D globe and flat map supporting various data layers\n- Multiple interfaces including web, desktop, terminal dashboard, CLI, and SDKs\n- Country Instability Index (CII) providing live risk scores for major countries\n\n## 이런 경우에 활용할 수 있어요\n\n- Monitoring live global geopolitical events and conflicts\n- Tracking financial markets, commodities, and crypto in real-time\n- Analyzing infrastructure and shipping chokepoints for risk assessment\n- Integrating situational data into external scripts or applications via APIs and SDKs\n\n## 시작하기\n\nTo quickly self-host the full stack, run the provided one-line install script using curl to clone, configure, and start the services, then open For local development, clone the repository, install dependencies with npm using Node.js version 24, then start the development server with npm run dev. Variant-specific development commands and environment variable configurations are detailed in the README.\n\n## 도입 전에 확인할 점\n\n- Some feature-specific data sources require credentials and API keys, as noted in the environment example file\n- Installation and development require Node.js version 24; older versions like Node.js 18 may cause build issues\n- Commercial use must comply with AGPL-3.0 license obligations or acquire separate commercial licensing\n- The official site and branding are reserved; forks should not present themselves as the official World Monitor\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-10 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 92,008 / 오늘 증가: 104\n- 주요 언어: TypeScript / 라이선스 표기: AGPL-3.0\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-10 21:58 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/koala73/worldmonitor)\n- [원문 README](https://github.com/koala73/worldmonitor/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-10",
+      "repository": {
+        "name": "koala73/worldmonitor",
+        "url": "https://github.com/koala73/worldmonitor",
+        "stars": 92008,
+        "todayStars": 104,
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "license": "AGPL-3.0",
+        "topics": [
+          "agent",
+          "ai",
+          "dashboard",
+          "gemini-cli-extension",
+          "geopolitics",
+          "mcp",
+          "mcp-server",
+          "monitoring",
+          "news",
+          "opensource",
+          "osint",
+          "palantir",
+          "situation"
+        ],
+        "updatedAt": "2026-12-10T12:37:38Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/koala73/worldmonitor/blob/main/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "sortBy": "total",
     "count": 2,
     "repositories": [
-      "nodejs/node",
-      "ruvnet/ruflo"
+      "NousResearch/hermes-agent",
+      "koala73/worldmonitor"
     ]
   }
 }
