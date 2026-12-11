@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T21:58:36.846802+09:00",
+  "updatedAt": "2026-12-11T22:40:55.234414+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -1740,14 +1740,89 @@
       },
       "readmeUrl": "https://github.com/koala73/worldmonitor/blob/main/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-11-DietrichGebert--ponytail",
+      "title": "DietrichGebert/ponytail: AI agent skill to write minimal, safe code",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 11일 22:40:55",
+      "createdAt": 1796996455234,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nPonytail is an AI agent skill designed to emulate a very experienced developer who drastically reduces code volume while ensuring safety, tests, and reliability. The approach focuses on writing only necessary code by leveraging existing codebase components, standard libraries, and minimal handcrafted logic. It integrates with multiple AI agents and offers features like code review, repo auditing, and a local dashboard (the board) to track costs and testing status. Ponytail aims to cut lines of code, reduce costs, and improve test coverage without sacrificing quality or security.\n\n## 주요 기능\n\n- Reduces code size substantially by reusing existing components and platform features\n- Includes commands to review code diffs and audit entire codebases focusing on bugs, security, tests, and performance\n- Tracks task metrics such as cost, tokens, agent time, and test pass status through a local dashboard\n- Supports installation on Claude Code, Codex, and other agents via provided prompts and instructions\n\n## 이런 경우에 활용할 수 있어요\n\n- Automated code generation with minimal, well-tested code in AI-assisted development\n- Continuous code quality checks via /ponytail-review and /ponytail-audit commands\n- Monitoring AI agent productivity and resource usage over time with local board\n- Integrating minimal and secure coding practices into AI coding agents\n\n## 시작하기\n\nInstall via plugin marketplaces for Claude Code or Codex using commands like \"/plugin marketplace add DietrichGebert/ponytail\" or add its skills to other agents by copying provided prompt files. Then enable lifecycle hooks as described and start new AI agent threads using Ponytail commands.\n\n## 도입 전에 확인할 점\n\n- Requires a compatible AI agent host that supports skills and commands as described\n- Only the official GitHub and npm sources should be trusted for installation to avoid malicious binaries\n- Not suitable for agents or environments lacking support for skills and command hooks\n- While it reduces code size, critical validations and security checks are never skipped, so output may differ from minimalist golfing approaches\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-11 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 208,923 / 오늘 증가: 645\n- 주요 언어: JavaScript / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-11 22:40 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/DietrichGebert/ponytail)\n- [원문 README](https://github.com/DietrichGebert/ponytail/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-11",
+      "repository": {
+        "name": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "stars": 208923,
+        "todayStars": 645,
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "license": "MIT",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude",
+          "claude-code",
+          "claude-code-plugin",
+          "cursor-rules",
+          "developer-tools",
+          "llm",
+          "prompt-engineering",
+          "yagni"
+        ],
+        "updatedAt": "2026-12-11T01:04:04Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/DietrichGebert/ponytail/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-11-koala73--worldmonitor",
+      "title": "koala73/worldmonitor: Real-time global intelligence dashboard and API",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 11일 22:40:55",
+      "createdAt": 1796996455234,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nWorld Monitor is an open-source, AI-powered platform providing a real-time global intelligence dashboard. It aggregates and synthesizes news, geopolitical events, markets, conflicts, and infrastructure data into a unified situational awareness interface. The project offers various usage surfaces including a web app, desktop app, terminal dashboard, CLI tools, and SDKs for multiple programming languages. It emphasizes a multilingual UI and supports variants for tech, finance, commodities, energy, and more, all maintained from a single codebase.\n\n## 주요 기능\n\n- AI-synthesized curated news feeds with geopolitical and market monitoring\n- Dual map engines with 3D globe and WebGL flat map views\n- Cross-stream signal correlation across military, economic, disaster, and escalation data\n- Country Instability Index (CII) with live updates for Tier-1 countries\n\n## 이런 경우에 활용할 수 있어요\n\n- Real-time monitoring of global geopolitical and conflict developments\n- Market and commodity price tracking alongside financial indices\n- Integration into scripts and agents via the MCP server and REST API\n- Development of custom situational awareness tools using SDKs across popular programming languages\n\n## 시작하기\n\nUse the one-line installer script to self-host the full stack via Docker, which sets up the dashboard, Redis, AIS relay, and seeds initial data. Alternatively, for local development, clone the repository, install dependencies via npm, and run the development server with npm run dev. Detailed deployment and variant-specific start commands are documented.\n\n## 도입 전에 확인할 점\n\n- API keys are optional but some feature-specific data sources require credentials in environment variables.\n- The project requires Node.js version 24 for local development; older Node.js versions may cause installation issues.\n- Adherence to AGPL-3.0 license terms is required when using or modifying the software, especially for commercial use.\n- Forks should not be presented as the official World Monitor site or brand to avoid confusion.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-11 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 92,690 / 오늘 증가: 673\n- 주요 언어: TypeScript / 라이선스 표기: AGPL-3.0\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-11 22:40 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/koala73/worldmonitor)\n- [원문 README](https://github.com/koala73/worldmonitor/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-11",
+      "repository": {
+        "name": "koala73/worldmonitor",
+        "url": "https://github.com/koala73/worldmonitor",
+        "stars": 92690,
+        "todayStars": 673,
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "license": "AGPL-3.0",
+        "topics": [
+          "agent",
+          "ai",
+          "dashboard",
+          "gemini-cli-extension",
+          "geopolitics",
+          "mcp",
+          "mcp-server",
+          "monitoring",
+          "news",
+          "opensource",
+          "osint",
+          "palantir",
+          "situation"
+        ],
+        "updatedAt": "2026-12-11T13:06:14Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/koala73/worldmonitor/blob/main/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-10",
+    "day": "2026-12-11",
     "sortBy": "total",
     "count": 2,
     "repositories": [
-      "NousResearch/hermes-agent",
+      "DietrichGebert/ponytail",
       "koala73/worldmonitor"
     ]
   }
