@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T22:40:55.234414+09:00",
+  "updatedAt": "2026-12-12T22:40:38.836546+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -1815,15 +1815,90 @@
       },
       "readmeUrl": "https://github.com/koala73/worldmonitor/blob/main/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-12-NousResearch--hermes-agent",
+      "title": "Hermes Agent - Self-improving AI Agent by Nous Research",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 12일 22:40:38",
+      "createdAt": 1797082838836,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nHermes Agent is an AI assistant designed to improve autonomously by learning from its interactions, creating and refining skills over time. It supports multiple AI models and platforms, providing a unified interface accessible through terminal UI or messaging apps like Telegram and Discord. The agent features persistent memory, scheduled automations, parallel task handling, and runs efficiently on various infrastructures including low-cost servers and serverless platforms. It aims to offer a flexible, extensible AI experience with open standards and comprehensive tooling.\n\n## 주요 기능\n\n- Built-in learning loop with autonomous skill creation and improvement\n- Unified terminal interface and multi-platform messaging gateway\n- Supports any AI model provider with easy switching and extensive integrations\n- Scheduled tasks with natural language cron and parallel subagent management\n\n## 이런 경우에 활용할 수 있어요\n\n- Personal AI assistant accessible via CLI or messaging apps\n- Automated workflows with scheduled reports and multi-step tool pipelines\n- Research on AI agent behavior with batch trajectory data\n- Migrating and consolidating settings from other AI agents\n\n## 시작하기\n\nInstall via provided shell scripts or PowerShell commands depending on your OS; start interacting with 'hermes' command, configure models and tools via CLI commands; optionally use 'hermes setup' or 'hermes setup --portal' for guided setup and OAuth login.\n\n## 도입 전에 확인할 점\n\n- Antivirus software may falsely flag bundled executables like 'uv.exe' as malware; whitelist required to avoid interruptions\n- Forks must obtain their own Google Cloud OAuth client and cannot reuse Nous Research credentials\n- Requires API keys from various AI providers unless using Nous Portal subscription\n- Running on unsupported environments may require additional configuration\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-12 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 270,873 / 오늘 증가: 336\n- 주요 언어: Python / 라이선스 표기: NOASSERTION\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-12 22:40 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/NousResearch/hermes-agent)\n- [원문 README](https://github.com/NousResearch/hermes-agent/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-12",
+      "repository": {
+        "name": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "stars": 270873,
+        "todayStars": 336,
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "license": "NOASSERTION",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "updatedAt": "2026-12-12T13:39:24Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-12-DietrichGebert--ponytail",
+      "title": "DietrichGebert/ponytail",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 12일 22:40:38",
+      "createdAt": 1797082838836,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nPonytail is a JavaScript prompt and skill designed to make AI agents code like the laziest senior developer, emphasizing minimal, necessary code without sacrificing validation, security, or testing. It reduces code size, development time, tokens, and cost while improving test coverage and bug detection compared to agents without Ponytail. The tool works by understanding the existing codebase and selecting the simplest solution possible, favoring reuse and built-in features. It provides commands for reviewing code diffs, auditing repos, and tracking technical debt, integrating with multiple AI agents.\n\n## 주요 기능\n\n- Minimizes code by reusing existing components and choosing the simplest solution.\n- Ensures high test coverage on risky logic and detects bugs more effectively than no-skill baselines.\n- Provides commands for detailed code reviews and audits identifying bugs, security issues, and missing tests.\n- Includes a monitoring board showing agent costs, token usage, and testing results over time.\n\n## 이런 경우에 활용할 수 있어요\n\n- Integrating with AI coding agents to automate production of concise, robust code.\n- Automated code review and audit to find bugs, security flaws, and technical debt before merging.\n- Tracking and managing technical debt via shortcut comments and impact metrics.\n- Evaluating and improving AI-generated code quality in real projects with metrics on time, cost, and test coverage.\n\n## 시작하기\n\nInstall Ponytail as a plugin or skill in supported AI agents like Claude Code or Codex using provided commands, trust lifecycle hooks if required, then start using its commands within the agent. Detailed installation steps and compatibility are provided in INSTALL.md.\n\n## 도입 전에 확인할 점\n\n- Ponytail requires a skill-capable host or agent that supports commands for full functionality.\n- It is opinionated about minimalism and might prioritize simplicity over feature richness when coding.\n- The prompt expects the codebase and problem to be understandable; isolated or unclear contexts might reduce effectiveness.\n- Commands and features like the band are limited to certain environments (e.g., Claude Code) and may not appear in others.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-12 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 210,021 / 오늘 증가: 1,110\n- 주요 언어: JavaScript / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-12 22:40 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/DietrichGebert/ponytail)\n- [원문 README](https://github.com/DietrichGebert/ponytail/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-12",
+      "repository": {
+        "name": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "stars": 210021,
+        "todayStars": 1110,
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "license": "MIT",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude",
+          "claude-code",
+          "claude-code-plugin",
+          "cursor-rules",
+          "developer-tools",
+          "llm",
+          "prompt-engineering",
+          "yagni"
+        ],
+        "updatedAt": "2026-12-12T04:18:38Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/DietrichGebert/ponytail/blob/main/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-11",
+    "day": "2026-12-12",
     "sortBy": "total",
     "count": 2,
     "repositories": [
-      "DietrichGebert/ponytail",
-      "koala73/worldmonitor"
+      "NousResearch/hermes-agent",
+      "DietrichGebert/ponytail"
     ]
   }
 }
