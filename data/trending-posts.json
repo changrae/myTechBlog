@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T22:40:38.836546+09:00",
+  "updatedAt": "2026-12-13T20:41:12.410077+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -1890,10 +1890,85 @@
       },
       "readmeUrl": "https://github.com/DietrichGebert/ponytail/blob/main/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-13-NousResearch--hermes-agent",
+      "title": "NousResearch/hermes-agent: The self-improving AI agent",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 13일 20:41:12",
+      "createdAt": 1797162072410,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nHermes Agent is a Python-based AI agent developed by Nous Research, designed to autonomously learn and improve through a built-in learning loop. It supports multiple interaction platforms such as Telegram, Discord, Slack, and CLI, and can be run on a variety of infrastructures including low-cost VPS and serverless environments. The agent integrates with numerous model providers, enables scheduled automations, and can delegate tasks to parallel subagents. It also supports importing data from other AI agents to ease migration.\n\n## 주요 기능\n\n- Built-in closed learning loop with autonomous skill creation, persistent memory, and self-improvement.\n- Multi-platform support including CLI and major messaging apps via a unified gateway process.\n- Flexible backend support allowing run on local machines, Docker, SSH, serverless platforms, and GPU clusters.\n- Comprehensive tooling including cron scheduler, skill parallelization, and integration with multiple LLM providers.\n\n## 이런 경우에 활용할 수 있어요\n\n- Continuous AI assistant that personalizes and improves over time with user interaction.\n- Automated scheduled tasks and reporting across communication platforms.\n- Concurrent complex workflows using spawned subagents operating in parallel.\n- Research purposes such as batch trajectory generation and model training data compression.\n\n## 시작하기\n\nInstall via a curl or PowerShell one-liner script available for Linux, macOS, WSL2, Windows, and Android Termux. After installation, start by running `hermes` in the terminal to begin interacting with the agent. Setup wizards and multiple CLI commands facilitate configuring models, tools, messaging gateways, and importing from other AI agents.\n\n## 도입 전에 확인할 점\n\n- Antivirus software may flag the bundled Rust Python package manager ('uv.exe') as a false positive; instructions to verify and whitelist it are provided.\n- Forks of Hermes Agent must use their own Google Cloud OAuth client and cannot reuse Nous Research client IDs, which may limit certain integrations.\n- The agent requires managing API keys for different services unless using the Nous Portal unified subscription.\n- Some advanced features, like parallel subagents and serverless backends, may require additional configuration and understanding of the platform.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-13 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 271,359 / 오늘 증가: 342\n- 주요 언어: Python / 라이선스 표기: NOASSERTION\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-13 20:41 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/NousResearch/hermes-agent)\n- [원문 README](https://github.com/NousResearch/hermes-agent/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-13",
+      "repository": {
+        "name": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "stars": 271359,
+        "todayStars": 342,
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "license": "NOASSERTION",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "updatedAt": "2026-12-13T11:34:32Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-13-DietrichGebert--ponytail",
+      "title": "DietrichGebert/ponytail: AI Agent Mimicking a Lazy Senior Developer",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 13일 20:41:12",
+      "createdAt": 1797162072410,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nPonytail is a JavaScript-based AI skill designed to make AI agents write minimal yet effective code, emulating a lazy senior developer who writes only the necessary lines without compromising quality. It integrates with multiple AI agents and focuses on reducing code size, cost, time, and tokens while ensuring comprehensive validation, error handling, security, accessibility, and testing. The system includes features like code review, repository audit, and automated task-to-PR creation with iterative reviews. Ponytail benchmarks show significant code and resource reductions with improved test coverage and bug detection capabilities.\n\n## 주요 기능\n\n- Minimizes code output while ensuring essential validations and tests are included\n- Performs detailed code reviews and audits highlighting bugs, security risks, and untested paths\n- Automates task handling by generating, testing, and iteratively reviewing pull requests\n- Compatibility with multiple AI agents including Claude Code, Codex, and others\n\n## 이런 경우에 활용할 수 있어요\n\n- Optimizing AI-generated code for efficiency and maintainability\n- Automating code quality assurance and review within AI-assisted development\n- Accelerating development cycles via end-to-end task-to-PR workflows\n- Monitoring and analyzing AI agent performance and resource usage\n\n## 시작하기\n\nInstall Ponytail as a plugin in supported AI agents like Claude Code or Codex using provided plugin marketplace commands. Alternatively, copy the skill file into your project for other agents. Start a new thread or session after installation to use Ponytail's commands and features.\n\n## 도입 전에 확인할 점\n\n- Requires an AI agent capable of running Ponytail commands and skills\n- Does not automatically merge pull requests—human review and merge control remain necessary\n- Commands and features depend on agent support; some advanced features may be agent-specific\n- Installation from unofficial sources may include malicious files—use only official GitHub or npm sources\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-13 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 211,181 / 오늘 증가: 1,323\n- 주요 언어: JavaScript / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-13 20:41 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/DietrichGebert/ponytail)\n- [원문 README](https://github.com/DietrichGebert/ponytail/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-13",
+      "repository": {
+        "name": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "stars": 211181,
+        "todayStars": 1323,
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "license": "MIT",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude",
+          "claude-code",
+          "claude-code-plugin",
+          "cursor-rules",
+          "developer-tools",
+          "llm",
+          "prompt-engineering",
+          "yagni"
+        ],
+        "updatedAt": "2026-12-13T04:58:39Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/DietrichGebert/ponytail/blob/main/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-12",
+    "day": "2026-12-13",
     "sortBy": "total",
     "count": 2,
     "repositories": [
