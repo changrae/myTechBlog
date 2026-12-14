@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T20:41:12.410077+09:00",
+  "updatedAt": "2026-12-14T21:25:59.396166+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -1965,15 +1965,90 @@
       },
       "readmeUrl": "https://github.com/DietrichGebert/ponytail/blob/main/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-14-NousResearch--hermes-agent",
+      "title": "NousResearch/hermes-agent: Self-improving AI Agent Framework",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 14일 21:25:59",
+      "createdAt": 1797251159396,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nHermes Agent is a self-improving AI agent designed by Nous Research that integrates a closed learning loop to create, improve, and persist skills autonomously. It supports multiple large language models, runs on various infrastructures from low-cost VPS to GPU clusters, and offers multi-platform access including CLI and messaging apps. Features include a rich terminal interface, scheduled automations, delegation through subagents, and persistent memory with session search. The project aims for research readiness and interoperability through open standards.\n\n## 주요 기능\n\n- Closed learning loop with autonomous skill creation and memory nudging\n- Multi-platform accessibility including terminal UI and messaging gateways (Telegram, Discord, Slack, etc.)\n- Built-in cron scheduler for automated tasks with natural language configuration\n- Supports switching among multiple LLM providers without code changes\n\n## 이런 경우에 활용할 수 있어요\n\n- Running a personal AI assistant that improves with usage across sessions\n- Automating scheduled reporting, backups, and audits in natural language\n- Research on AI agent behaviors using batch trajectory generation and compression\n- Integrating with multiple communication platforms for conversational AI experiences\n\n## 시작하기\n\nInstall via provided shell script for Linux/macOS/WSL2 or PowerShell script for native Windows, then start the interactive CLI with the `hermes` command. Configuration and setup wizards assist in choosing models, tools, and gateway messaging platforms. Documentation provides detailed command and usage guidance.\n\n## 도입 전에 확인할 점\n\n- Antivirus software may flag bundled Rust binary ('uv.exe') as false positive; verification and whitelisting steps are documented\n- Running on native Windows and WSL2 have different installation paths and behavior\n- Forks need their own OAuth credentials and cannot reuse Nous Research's client ID\n- Hermes works with many LLM providers but users must handle API keys or use Nous Portal subscription\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-14 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 272,006 / 오늘 증가: 676\n- 주요 언어: Python / 라이선스 표기: NOASSERTION\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-14 21:25 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/NousResearch/hermes-agent)\n- [원문 README](https://github.com/NousResearch/hermes-agent/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-14",
+      "repository": {
+        "name": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "stars": 272006,
+        "todayStars": 676,
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "license": "NOASSERTION",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "updatedAt": "2026-12-14T12:25:10Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-14-Genymobile--scrcpy",
+      "title": "Genymobile/scrcpy",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 14일 21:25:59",
+      "createdAt": 1797251159396,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nscrcpy는 USB 또는 TCP/IP를 통해 연결된 안드로이드 기기의 화면과 오디오를 컴퓨터에서 실시간으로 미러링하고 제어할 수 있는 오픈소스 애플리케이션입니다. 루트 권한 또는 기기에 별도 앱 설치 없이 작동하며, 리눅스, 윈도우, macOS 등 다양한 운영체제를 지원합니다. 주요 특성으로는 고해상도, 고프레임, 낮은 지연 시간과 빠른 시작 속도를 꼽을 수 있습니다. 사용자는 키보드 및 마우스, 게임패드로 기기를 제어할 수 있으며, 화면 녹화, 카메라 미러링, 오디오 전달 등 다양한 기능도 제공합니다.\n\n## 주요 기능\n\n- USB 및 TCP/IP를 통한 안드로이드 기기 화면 및 오디오 미러링\n- 키보드, 마우스, 게임패드 입력 시뮬레이션 지원\n- 고해상도(1920×1080 이상)와 30~120fps 성능 제공\n- 화면 녹화, 가상 디스플레이, 카메라 미러링 등 다양한 추가 기능\n\n## 이런 경우에 활용할 수 있어요\n\n- 컴퓨터에서 안드로이드 기기 화면 실시간 모니터링 및 제어\n- 게임패드 등 외부 입력 장치를 활용한 안드로이드 게임 플레이\n- 안드로이드 기기 화면 녹화 및 방송용 스트리밍\n- 카메라 영상을 컴퓨터 웹캠으로 활용 (리눅스 전용)\n\n## 시작하기\n\n안드로이드 기기에서 USB 디버깅을 활성화하고, 운영체제에 맞는 scrcpy 버전을 설치 후 실행하면 됩니다. 자세한 설치 및 실행 방법은 Linux, Windows, macOS 전용 문서를 참고하세요.\n\n## 도입 전에 확인할 점\n\n- 공식 GitHub 저장소 외 출처에서의 scrcpy 다운로드는 신뢰할 수 없습니다.\n- 일부 제조사 기기에서는 추가 USB 디버깅 권한 설정과 재부팅이 필요할 수 있습니다.\n- OTG 모드는 USB 디버깅 없이도 사용 가능하지만 기능에 제한이 있을 수 있습니다.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-14 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 157,480 / 오늘 증가: 165\n- 주요 언어: C / 라이선스 표기: Apache-2.0\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-14 21:25 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/Genymobile/scrcpy)\n- [원문 README](https://github.com/Genymobile/scrcpy/blob/master/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-14",
+      "repository": {
+        "name": "Genymobile/scrcpy",
+        "url": "https://github.com/Genymobile/scrcpy",
+        "stars": 157480,
+        "todayStars": 165,
+        "description": "Display and control your Android device",
+        "language": "C",
+        "license": "Apache-2.0",
+        "topics": [
+          "android",
+          "c",
+          "camera",
+          "ffmpeg",
+          "libav",
+          "mirroring",
+          "recording",
+          "screen",
+          "sdl3",
+          "virtualdisplay"
+        ],
+        "updatedAt": "2026-12-11T23:53:58Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/Genymobile/scrcpy/blob/master/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-13",
+    "day": "2026-12-14",
     "sortBy": "total",
     "count": 2,
     "repositories": [
       "NousResearch/hermes-agent",
-      "DietrichGebert/ponytail"
+      "Genymobile/scrcpy"
     ]
   }
 }
