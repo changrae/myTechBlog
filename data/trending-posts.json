@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T21:25:59.396166+09:00",
+  "updatedAt": "2026-12-16T03:18:51.310524+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -2040,15 +2040,74 @@
       },
       "readmeUrl": "https://github.com/Genymobile/scrcpy/blob/master/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-16-mattpocock--skills",
+      "title": "mattpocock/skills - Skills for Real Engineers",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 16일 03:18:51",
+      "createdAt": 1797358731310,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nThis repository offers a collection of composable AI agent skills designed to assist software engineers in developing real applications more effectively. It emphasizes aligning AI agent output with human intent through structured questioning and shared domain language. The skills help improve engineering processes such as test-driven development, debugging, codebase architecture, and issue triage, aiming to reduce common failure modes in agent-assisted coding. The author provides frequent updates and strong community support via a newsletter.\n\n## 주요 기능\n\n- Comprehensive set of user-invoked and model-invoked AI skills for software engineering tasks\n- Supports workflows like grilling sessions to clarify requirements, test-driven development, and architectural improvements\n- Integrates with multiple AI agents and environments including Claude, Codex, GitHub Copilot, Gemini, and others\n- Encourages building shared language and documentation (glossaries and ADRs) to reduce verbosity and miscommunication\n\n## 이런 경우에 활용할 수 있어요\n\n- Aligning AI-generated code with specific project requirements through interactive questioning\n- Automating and improving test coverage and debugging within development workflows\n- Organizing and triaging project issues and tickets with label-driven processes\n- Continuous codebase design improvements to maintain system clarity and modularity\n\n## 시작하기\n\nTo start, install the skills plugin compatible with your AI agent (e.g., Claude, Codex, GitHub Copilot) using the specified command for that platform. Then run the `/setup-matt-pocock-skills` skill once per repository to configure issue trackers, labels, and documentation locations. After setup, skills can be invoked as designed in your agent.\n\n## 도입 전에 확인할 점\n\n- Some skills require manual updates depending on the agent used, so ensure to follow update instructions per environment\n- Effective use depends on active participation to answer clarifying questions and maintain documentation\n- While skills aim to reduce coding errors, they do not guarantee bug-free code\n- The approach does not remove the need for developer oversight and domain expertise\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-16 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 348,046 / 오늘 증가: 904\n- 주요 언어: Shell / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-16 03:18 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/mattpocock/skills)\n- [원문 README](https://github.com/mattpocock/skills/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-16",
+      "repository": {
+        "name": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "stars": 348046,
+        "todayStars": 904,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "license": "MIT",
+        "topics": [],
+        "updatedAt": "2026-12-15T13:20:28Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-16-obra--superpowers",
+      "title": "obra/superpowers - 에이전트 기반 소프트웨어 개발 방법론 및 스킬 프레임워크",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 16일 03:18:51",
+      "createdAt": 1797358731310,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nSuperpowers는 코딩 에이전트를 위한 완전한 소프트웨어 개발 방법론으로, 사용자와 대화를 통해 요구사항을 명확하게 도출하고, 상세한 설계와 구현 계획을 수립한다. 이후 세부 작업별로 하위 에이전트를 배정해 테스트 주도 개발(TDD) 원칙을 엄격히 적용하며 독립적으로 작업을 진행한다. 프로젝트 진행 중 발생하는 문제를 진단하는 도구도 포함되어 있어 체계적인 문제 해결이 가능하다. 이 방법론은 복잡성을 줄이고 증거 기반으로 품질을 관리하는 철학을 따른다.\n\n## 주요 기능\n\n- 에이전트와 대화로 요구사항 구체화 및 설계 문서 생성\n- 작업 단위를 세분화하고 하위 에이전트를 통한 병렬·자동 작업 실행\n- 테스트 주도 개발(TDD)과 코드 리뷰를 필수화하여 품질 보장\n- 문제 발생 시 세션 단위로 원인 진단 및 보고서 생성 기능 제공\n\n## 이런 경우에 활용할 수 있어요\n\n- 개발 초기 단계에 요구사항 명확화 및 설계 승인 활용\n- 복잡한 소프트웨어 프로젝트에서 하위 작업 병렬 처리 및 자동화\n- TDD 방식을 엄격히 적용하는 개발 프로젝트\n- 프로젝트 진행 중 문제 발생시 자동 진단 및 개선 피드백 활용\n\n## 시작하기\n\nSuperpowers는 다양한 코딩 에이전트 환경에서 사용 가능하며, 각 하니스별로 플러그인 설치 방식이 다르다. 예를 들어 Claude Code, Antigravity, Codex, Cursor, Devin CLI 등에서 공식 마켓플레이스나 명령어를 통해 설치할 수 있다. 상세한 설치 방법은 해당 환경에 맞는 섹션을 참고하면 된다.\n\n## 도입 전에 확인할 점\n\n- 각 코딩 에이전트 하니스별로 별도의 설치가 필요하며 중복 설치가 요구될 수 있음\n- 시스템의 자동화와 에이전트 작업은 계획 승인 후 동작하므로 설계 검토가 중요함\n- 긴 세션에서는 후처리 작업 일부가 작동하지 않을 수 있어 세션 관리에 유의해야 함\n- 커뮤니티 기여는 제한적이며 에이전트 호환성 유지가 요구됨\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-16 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 338,358 / 오늘 증가: 589\n- 주요 언어: Shell / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-16 03:18 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/obra/superpowers)\n- [원문 README](https://github.com/obra/superpowers/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-16",
+      "repository": {
+        "name": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "stars": 338358,
+        "todayStars": 589,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "license": "MIT",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "updatedAt": "2026-12-12T00:33:23Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/obra/superpowers/blob/main/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-14",
+    "day": "2026-12-16",
     "sortBy": "total",
     "count": 2,
     "repositories": [
-      "NousResearch/hermes-agent",
-      "Genymobile/scrcpy"
+      "mattpocock/skills",
+      "obra/superpowers"
     ]
   }
 }
