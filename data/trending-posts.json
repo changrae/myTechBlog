@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T03:18:51.310524+09:00",
+  "updatedAt": "2026-12-17T13:39:27.814252+09:00",
   "posts": [
     {
       "id": "trending-2026-11-17-sveltejs--svelte",
@@ -2099,15 +2099,86 @@
       },
       "readmeUrl": "https://github.com/obra/superpowers/blob/main/README.md",
       "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-17-mattpocock--skills",
+      "title": "mattpocock/skills: Skills for Real Engineers using AI agents",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 17일 13:39:27",
+      "createdAt": 1797482367814,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nThe mattpocock/skills repository offers a collection of AI agent skills tailored for software engineering tasks, designed to be small, composable, and adaptable across different agent models. It emphasizes engineering fundamentals such as alignment, feedback loops, and architectural design to improve software development with AI assistance. The skills address common issues like miscommunication with agents, verbosity, buggy code generation, and codebase degradation. The project encourages deep collaboration between human engineers and AI, supported by tools to triage issues, run test-driven development, diagnose bugs, and improve code quality.\n\n## 주요 기능\n\n- User-invoked and model-invoked AI skills for code and productivity workflows\n- Skills for grilling requirements, triaging issues, TDD workflows, debugging, and architectural improvements\n- Integration plugins for multiple AI agents like Claude, Codex, GitHub Copilot, Gemini CLI\n- Support for maintaining shared domain languages, automated code reviews, and interactive bash wizards\n\n## 이런 경우에 활용할 수 있어요\n\n- Aligning AI-generated work with user intentions through detailed questioning\n- Improving code quality via feedback loops including tests and refactoring\n- Managing issue triage and software design decisions with AI assistance\n- Building prototypes, documenting research, and generating pull request summaries automatically\n\n## 시작하기\n\nInstallation varies by agent. For example, with Claude Code, install via `claude plugin install mattpocock-skills@claude-plugins-official`. Then run the `/setup-matt-pocock-skills` command once per repository to configure issue trackers, labels, and documentation paths. Afterwards, invoke user-facing skills as needed.\n\n## 도입 전에 확인할 점\n\n- Installing skills for multiple agents simultaneously can cause duplication.\n- The skills require manual updates in some agents or use auto-updates where supported.\n- They rely on configuration per repository, including issue trackers and labels, requiring an initial setup step.\n- These skills aim to aid engineering processes but do not guarantee perfect AI outputs or bug-free code.\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-17 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 349,856 / 오늘 증가: 1,313\n- 주요 언어: Shell / 라이선스 표기: MIT\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-17 13:39 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/mattpocock/skills)\n- [원문 README](https://github.com/mattpocock/skills/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-17",
+      "repository": {
+        "name": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "stars": 349856,
+        "todayStars": 1313,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "license": "MIT",
+        "topics": [],
+        "updatedAt": "2026-12-16T08:07:36Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "sortBy": "total"
+    },
+    {
+      "id": "trending-2026-12-17-heygen-com--hyperframes",
+      "title": "heygen-com/hyperframes - 오픈소스 AI 비디오 편집기",
+      "author": "devlog · GitHub Trending",
+      "date": "2026년 12월 17일 13:39:27",
+      "createdAt": 1797482367814,
+      "lastModified": null,
+      "content": "## 한눈에 보기\n\nHyperFrames는 HTML, CSS, 자바스크립트, 미디어 및 애니메이션을 이용해 MP4 비디오를 생성하는 오픈소스 AI 비디오 편집 프레임워크입니다. HeyGen에서 개발했으며, 사용자는 직접 촬영한 영상 편집 또는 원하는 비디오를 생성 및 재구성할 수 있습니다. 웹 브라우저와 데스크톱 앱 모두 지원하며, Claude Code, Codex, Cursor 같은 AI 코딩 에이전트와 통합해 사용할 수 있습니다. 노드.js와 FFmpeg를 요구하며, 클라우드 렌더링 및 AWS Lambda 배포도 가능합니다.\n\n## 주요 기능\n\n- HTML과 애니메이션으로 비디오를 결정론적 MP4로 렌더링\n- 웹 및 데스크톱 앱에서 AI 에이전트 기반 영상 제작 및 편집 지원\n- AI 코딩 에이전트와 CLI 연동으로 자동화된 영상 제작 가능\n- 커스텀 스킬 및 라이브러리를 통한 다양한 비디오 구성 요소 활용\n\n## 이런 경우에 활용할 수 있어요\n\n- 휴대폰 촬영 영상으로 소셜 미디어용 UGC 영상 제작과 캡션 추가\n- 멀티카메라 영상 정리 및 자막입힌 팟캐스트 에피소드 편집\n- 웹 사이트 콘텐츠를 활용한 제품 데모와 튜토리얼 영상 제작\n- 비디오 리메이크 및 애니메이션 자막, 데이터 시각화, 모션 그래픽 등 다양한 영상 콘텐츠 제작\n\n## 시작하기\n\nNode.js 22.19 이상과 FFmpeg 설치 후 npx 명령어로 'heygen-com/hyperframes' 스킬을 추가하고 CLI에서 'init', 'preview', 'render' 명령어로 프로젝트를 시작할 수 있습니다. 자세한 내용은 공식 문서의 빠른 시작 가이드를 참고하세요.\n\n## 도입 전에 확인할 점\n\n- 실행을 위해 최신 Node.js 및 FFmpeg 설치가 필요함\n- AI 코딩 에이전트 통합 시 추가 설정과 매니페스트가 필요할 수 있음\n- 커뮤니티 스킬은 별도로 유지되며 신중한 검토 후 사용 권장\n- 비디오 스타일 및 구성 요소는 사전 정의된 블록 또는 스킬 의존\n\n## 선정 기준과 저장소 정보\n\n- 2026-12-17 GitHub Trending 일간 목록에서 누적 Star 내림차순 상위 2개 선정\n- 누적 Star: 108,850 / 오늘 증가: 2,118\n- 주요 언어: TypeScript / 라이선스 표기: Apache-2.0\n- 저장소 보관 상태: 보관되지 않음\n- 수집 시각: 2026-12-17 13:39 KST\n\n이 글은 저장소 설명과 README를 바탕으로 AI가 요약한 문서 리뷰입니다. 직접 설치·실행한 결과가 아니며 Star 수는 수집 시점 기준입니다.\n\n## 참고 자료\n\n- [GitHub 저장소](https://github.com/heygen-com/hyperframes)\n- [원문 README](https://github.com/heygen-com/hyperframes/blob/main/README.md)\n- [GitHub Trending 일간 목록](https://github.com/trending?since=daily)\n",
+      "source": "github-trending",
+      "publicationDay": "2026-12-17",
+      "repository": {
+        "name": "heygen-com/hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "stars": 108850,
+        "todayStars": 2118,
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "ai-agents",
+          "ai-video",
+          "ai-video-editor",
+          "animation",
+          "claude-code",
+          "ffmpeg",
+          "gsap",
+          "html",
+          "html-to-video",
+          "mcp",
+          "motion-graphics",
+          "puppeteer",
+          "remotion-alternative",
+          "rendering",
+          "typescript",
+          "video-editing",
+          "video-editor",
+          "video-generation"
+        ],
+        "updatedAt": "2026-12-17T04:38:53Z",
+        "archived": false
+      },
+      "readmeUrl": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
+      "sortBy": "total"
     }
   ],
   "lastRun": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "sortBy": "total",
     "count": 2,
     "repositories": [
       "mattpocock/skills",
-      "obra/superpowers"
+      "heygen-com/hyperframes"
     ]
   }
 }
